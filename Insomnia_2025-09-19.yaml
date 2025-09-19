@@ -1,0 +1,336 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756465962961
+  modified: 1756465962961
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_260d641cf8a4419199b4cf12bd89cf96
+      created: 1756466411880
+      modified: 1757081027505
+      sortKey: -1756466411880
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_1117a00f0689444c85ca272d3ca205a2
+          created: 1756466467460
+          modified: 1756466467460
+          sortKey: -1756466467460
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_3d81664dd3404475ab0e143665a25ffb
+          created: 1756485434611
+          modified: 1756485447478
+          sortKey: -1756485434612
+          description: ""
+  - name: Escola
+    meta:
+      id: fld_4262571f211545f7ba0c2a5def3a96fb
+      created: 1757081045644
+      modified: 1757081045644
+      sortKey: -1757081045644
+      description: ""
+    children:
+      - name: Professores
+        meta:
+          id: fld_e44aa6e3a35641bc9a2a220107e36ca7
+          created: 1757081078185
+          modified: 1757081124792
+          sortKey: -1757081117780
+          description: ""
+      - name: Disciplinas
+        meta:
+          id: fld_7a5876d6455a4535a6fbcaa6a5f6066d
+          created: 1757081090968
+          modified: 1757081090968
+          sortKey: -1757081090968
+          description: ""
+      - name: Possui
+        meta:
+          id: fld_6e57ea1fa60f496995545860741e1d3d
+          created: 1757081108976
+          modified: 1757081108976
+          sortKey: -1757081108976
+          description: ""
+      - name: Turmas
+        meta:
+          id: fld_5e9ba686610a4d81a600863e09c265c2
+          created: 1757081117680
+          modified: 1757081117680
+          sortKey: -1757081117680
+          description: ""
+  - name: Loja
+    meta:
+      id: fld_ea1956ccc2e84721a6871c54a6ddd131
+      created: 1758287804611
+      modified: 1758287804611
+      sortKey: -1758287804611
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_407a034b7bae4ca8a75f74655406b298
+          created: 1758287824244
+          modified: 1758287845187
+          sortKey: -1758287842834
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes/40579431568
+            name: Buscar
+            meta:
+              id: req_58f20bb5df95450ca55a5bb9cd4f8ba9
+              created: 1758287851666
+              modified: 1758289279690
+              isPrivate: false
+              description: ""
+              sortKey: -1758287914814
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Cadastrar
+            meta:
+              id: req_f56a6f029db64a25970a4588d56eb600
+              created: 1758287914714
+              modified: 1758289259210
+              isPrivate: false
+              description: ""
+              sortKey: -1758287914714
+            method: POST
+            body:
+              mimeType: application/json
+              text: |
+                {
+                	"nome completo": "Vinicius Guilherme Netto de Godoi",
+                	"e-mail": "vinicius@gmail.com",
+                	"CPF": "40579431568",
+                	"telefone": "(19) 937446276",
+                	"endereço": "logo ali tbm"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedidos
+        meta:
+          id: fld_bf9d64d5abca4980b1c6c826c2e2b249
+          created: 1758287834174
+          modified: 1758287846933
+          sortKey: -1758287842784
+          description: ""
+        children:
+          - url: http://localhost:3000/pedidos
+            name: Listar
+            meta:
+              id: req_38c3ab890900425db8a14a658d89d4dc
+              created: 1758289469501
+              modified: 1758289643253
+              isPrivate: false
+              description: ""
+              sortKey: -1758289504881
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos
+            name: Cadastrar
+            meta:
+              id: req_1918c2c1b5824d39aef325d714a12991
+              created: 1758289504781
+              modified: 1758289751454
+              isPrivate: false
+              description: ""
+              sortKey: -1758289504781
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                	{
+                		"id": "22",
+                		"cpf": "94755637186",
+                		"idProduto": "3",
+                		"quantidade": 1,
+                		"data": "2025-09-01",
+                		"status": "cancelado"
+                	}
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos
+            name: Alterar
+            meta:
+              id: req_3e6ed00af0a341c4a0494c01b5426ccf
+              created: 1758289525965
+              modified: 1758291096709
+              isPrivate: false
+              description: ""
+              sortKey: -1758289504681
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                	{
+                		"id": "22",
+                		"cpf": "94755637186",
+                		"idProduto": "3",
+                		"quantidade": 1,
+                		"data": "2025-09-12",
+                		"status": "cancelado"
+                	}
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Produtos
+        meta:
+          id: fld_5b65a270c99e404182b521f913bd94da
+          created: 1758287842734
+          modified: 1758287842734
+          sortKey: -1758287842734
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos/2
+            name: Buscar
+            meta:
+              id: req_f8da17fd8b9843c1b2f92b372fd73ce4
+              created: 1758290076275
+              modified: 1758292133657
+              isPrivate: false
+              description: ""
+              sortKey: -1758290104812
+            method: GET
+            parameters:
+              - id: pair_b5a101f85b054a11b20ec62fe5f5e241
+                name: Path parametersPath parameters are url path segments that start with a
+                  colon ':' e.g. ':id'404 Not Found42 ms149 BJust NowPreview
+                value: ""
+                description: ""
+                disabled: false
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/3
+            name: Atualizar
+            meta:
+              id: req_61ef070ec240468bb5d535d5b67fc5bf
+              created: 1758290089640
+              modified: 1758292093213
+              isPrivate: false
+              description: ""
+              sortKey: -1758290104762
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": "3",
+                	"nome": "Mochila Escolar",
+                	"descricao": "Mochila para escola com diversos compartimentos",
+                	"preco": 90,
+                	"quantidade": 40
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto/2
+            name: Apagar
+            meta:
+              id: req_11b7ab2a36934d4984ac572097d4c0e6
+              created: 1758290104712
+              modified: 1758292124857
+              isPrivate: false
+              description: ""
+              sortKey: -1758290104712
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466021616
+    modified: 1756466021616
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466021609
+    modified: 1756466021609
+    isPrivate: false
